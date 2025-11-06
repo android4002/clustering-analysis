@@ -1,0 +1,13 @@
+{
+  "optimal_k": 3,
+  "reason": "K=2 лучше по силуэту, но K=3 конкурентоспособен по Davies-Bouldin и дает больше деталей.",
+  "k2_silhouette": 0.1465237291054987,
+  "k2_acceptable": true,
+  "k2_vs_k3_relative_diff": 18.26625158913457,
+  "k2_significantly_better_than_k3": true,
+  "k2_vs_k4_relative_diff": 35.3066423589211,
+  "k2_significantly_better_than_k4": true,
+  "decision_log": [
+    "⚖️ K=2 vs K=3 компромисс → выбран K=3"
+  ]
+}

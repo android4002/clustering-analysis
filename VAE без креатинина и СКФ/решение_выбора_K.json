@@ -1,0 +1,13 @@
+{
+  "optimal_k": 2,
+  "reason": "K=2 выбран по умолчанию",
+  "k2_silhouette": 0.1230414789566812,
+  "k2_acceptable": true,
+  "k2_vs_k3_relative_diff": 11.545787290791628,
+  "k2_significantly_better_than_k3": false,
+  "k2_vs_k4_relative_diff": 35.53680075623477,
+  "k2_significantly_better_than_k4": true,
+  "decision_log": [
+    "K=2 по умолчанию"
+  ]
+}
